@@ -10,11 +10,18 @@
     main { max-width: 800px; margin: 30px auto; padding: 0 20px; }
     .mod { background: #1e1e1e; padding: 20px; border-radius: 10px; margin-bottom: 20px; }
     .mod a { color: #4da3ff; }
-
-    .wyrozniony { background: linear-gradient(135deg, #2a1745, #1e1e1e); border: 2px solid #a855f7; box-shadow: 0 0 20px rgba(168, 85, 247, 0.5); position: relative; }
-    .wyrozniony a { display: inline-block; background: #a855f7; color: #fff; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; }
-    .plakietka { display: inline-block; background: #a855f7; color: #fff; font-size: 12px; font-weight: bold; padding: 4px 10px; border-radius: 20px; letter-spacing: 1px; margin-bottom: 10px; }
+    .plakietka { display: inline-block; color: #fff; font-size: 12px; font-weight: bold; padding: 4px 10px; border-radius: 20px; letter-spacing: 1px; margin-bottom: 10px; }
     .uwaga { font-size: 14px; color: #f0b429; }
+
+    /* Texture pack - fioletowy */
+    .wyrozniony { background: linear-gradient(135deg, #2a1745, #1e1e1e); border: 2px solid #a855f7; box-shadow: 0 0 20px rgba(168, 85, 247, 0.5); }
+    .wyrozniony a { display: inline-block; background: #a855f7; color: #fff; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+    .wyrozniony .plakietka { background: #a855f7; }
+
+    /* Mody - zielony */
+    .zielony { background: linear-gradient(135deg, #12351f, #1e1e1e); border: 2px solid #22c55e; box-shadow: 0 0 20px rgba(34, 197, 94, 0.5); }
+    .zielony a { display: inline-block; background: #22c55e; color: #fff; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+    .zielony .plakietka { background: #22c55e; }
   </style>
 </head>
 <body>
@@ -33,7 +40,8 @@
       <a href="Perla_TexturePack.zip" download>Pobierz texture pack</a>
     </div>
 
-    <div class="mod">
+    <div class="mod zielony">
+      <span class="plakietka">🧩 MOD</span>
       <h2>Mapa Lokacji</h2>
       <p>Zapisuj swoje ulubione miejsca w świecie Minecrafta i oglądaj je na kolorowej mapie. Wystarczy wpisać komendę <b>/lokalizacja zapisz (nazwa)</b>, a lokacja pojawi się na mapie, którą otworzysz klawiszem <b>M</b>. Koniec z gubieniem się i szukaniem bazy po omacku!</p>
       <p><b>Wersja moda:</b> 1.2.2<br>
@@ -43,7 +51,8 @@
       <a href="mapamod-1.2.2.jar" download>Pobierz</a>
     </div>
 
-    <div class="mod">
+    <div class="mod zielony">
+      <span class="plakietka">🧩 MOD</span>
       <h2>GoMod</h2>
       <p>Automatyczna nawigacja do wskazanych współrzędnych. Postać sama dojdzie na miejsce, omijając przeszkody, budując mostki, kopiąc tunele (ręką lub kilofem), otwierając drzwi i pływając przez wodę. Mod potrafi też uratować cię przed upadkiem wiaderkiem wody i sam zjeść jedzenie, gdy zgłodniejesz.</p>
       <p><b>Wersja moda:</b> 1.5.2<br>
@@ -53,7 +62,8 @@
       <a href="gomod-1_5_2.jar" download>Pobierz</a>
     </div>
 
-    <div class="mod">
+    <div class="mod zielony">
+      <span class="plakietka">🧩 MOD</span>
       <h2>AutoK</h2>
       <p>Mały mod do automatycznej walki. Komenda <b>=AutoK</b> automatycznie bije Creakingi, a komenda <b>=AutoK*</b> bije moba, na którego akurat celujesz.</p>
       <p><b>Wersja moda:</b> 1.2.1<br>
@@ -61,7 +71,7 @@
       <b>Wymaga:</b> Fabric Loader (0.16.0 lub nowszy), Fabric API<br>
       <b>Działa po stronie:</b> klienta (nie trzeba go instalować na serwerze)</p>
       <p class="uwaga">⚠️ Na serwerach multiplayer automatyczna walka może być zabroniona. Używaj tylko tam, gdzie pozwala na to regulamin.</p>
-      <a href="autok-1.2.1.jar" download>Pobierz</a>
+      <a href="autok-1_2_1.jar" download>Pobierz</a>
     </div>
 
   </main>
